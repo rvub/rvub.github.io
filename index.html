@@ -1,24 +1,359 @@
-<!doctype html>
-<html lang="ar" dir="rtl">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Unofficial Resident Data Demo</title>
-    <meta name="description" content="Unofficial editable demo for sample resident data. Not a government document." />
-    <meta property="og:title" content="Unofficial Resident Data Demo" />
-    <meta property="og:description" content="Editable sample data marked as unofficial and not valid for identification." />
-    <meta property="og:type" content="website" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
-</html>
 
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zeynep Giyim A.Ş. | بيانات الترخيص</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Tahoma, Arial, sans-serif;
+    background: #f4f6f9;
+    color: #253342;
+}
+
+header {
+    background: #ffffff;
+    border-bottom: 1px solid #e1e5eb;
+    padding: 25px;
+    text-align: center;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: #087b91;
+}
+
+.subtitle {
+    color: #788594;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 0 15px;
+}
+
+.heading {
+    margin-bottom: 25px;
+}
+
+.heading h1 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.heading p {
+    color: #788594;
+    font-size: 14px;
+}
+
+.section {
+    background: #fff;
+    border: 1px solid #e1e5eb;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    overflow: hidden;
+    box-shadow: 0 3px 15px rgba(0,0,0,.03);
+}
+
+.section-title {
+    background: #087b91;
+    color: white;
+    padding: 18px 22px;
+    font-size: 17px;
+}
+
+.section-title small {
+    display: block;
+    font-size: 12px;
+    margin-top: 5px;
+    opacity: .85;
+}
+
+.data-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    padding: 12px;
+}
+
+.item {
+    padding: 20px;
+    border-bottom: 1px solid #edf0f4;
+}
+
+.label {
+    font-size: 13px;
+    color: #81909f;
+    margin-bottom: 10px;
+}
+
+.value {
+    font-size: 16px;
+    font-weight: bold;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.full {
+    grid-column: 1 / -1;
+}
+
+footer {
+    padding: 25px;
+    text-align: center;
+    background: white;
+    border-top: 1px solid #e1e5eb;
+    color: #788594;
+    font-size: 13px;
+    line-height: 2;
+}
+
+@media (max-width: 600px) {
+    .data-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .heading h1 {
+        font-size: 21px;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .item {
+        padding: 15px;
+    }
+
+    .value {
+        font-size: 14px;
+    }
+
+    .container {
+        margin: 20px auto;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Zeynep Giyim A.Ş.</div>
+    <div class="subtitle">زينب للأزياء</div>
+</header>
+
+<main class="container">
+
+    <div class="heading">
+        <h1>بيانات الترخيص التجاري</h1>
+        <p>Commercial License Information</p>
+    </div>
+
+    <section class="section">
+
+        <div class="section-title">
+            بيانات السجل التجاري
+            <small>Commercial Registration Information</small>
+        </div>
+
+        <div class="data-grid">
+
+            <div class="item">
+                <div class="label">رقم السجل التجاري</div>
+                <div class="value">1075643</div>
+            </div>
+
+            <div class="item">
+                <div class="label">اسم السجل التجاري</div>
+                <div class="value">Zeynep Giyim A.Ş.</div>
+            </div>
+
+            <div class="item">
+                <div class="label">الاسم التجاري بالعربية</div>
+                <div class="value">زينب للأزياء</div>
+            </div>
+
+            <div class="item">
+                <div class="label">الشكل القانوني</div>
+                <div class="value">من الشركات الكبرى</div>
+            </div>
+
+            <div class="item">
+                <div class="label">حالة السجل بحسب المستند</div>
+                <div class="value">نشط — Active</div>
+            </div>
+
+            <div class="item">
+                <div class="label">تاريخ التسجيل</div>
+                <div class="value">2022/08/20</div>
+            </div>
+
+            <div class="item">
+                <div class="label">تاريخ الانتهاء المدون</div>
+                <div class="value">2028/12/11</div>
+            </div>
+
+            <div class="item">
+                <div class="label">الاستثمار الأجنبي</div>
+                <div class="value">نعم — Yes</div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="section">
+
+        <div class="section-title">
+            بيانات الترخيص
+            <small>License Information</small>
+        </div>
+
+        <div class="data-grid">
+
+            <div class="item">
+                <div class="label">رقم الترخيص</div>
+                <div class="value">L46664742</div>
+            </div>
+
+            <div class="item">
+                <div class="label">تعريف الترخيص</div>
+                <div class="value">LD-1673</div>
+            </div>
+
+            <div class="item full">
+                <div class="label">النشاط الاقتصادي</div>
+                <div class="value">
+                    خدمات الترويج والتسويق على المواقع الإلكترونية
+                    ووسائل التواصل الاجتماعي (البلديات)
+                </div>
+            </div>
+
+            <div class="item full">
+                <div class="label">Economic Activity</div>
+                <div class="value" dir="ltr">
+                    Marketing and Promotion Services on Social Media
+                    (Municipalities)
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="label">مدة الترخيص</div>
+                <div class="value">12 شهرًا</div>
+            </div>
+
+            <div class="item">
+                <div class="label">الإصدار الأول</div>
+                <div class="value">2024/06/25</div>
+            </div>
+
+            <div class="item">
+                <div class="label">تاريخ الإصدار</div>
+                <div class="value">2022/08/20</div>
+            </div>
+
+            <div class="item">
+                <div class="label">تاريخ الانتهاء المدون</div>
+                <div class="value">2028/12/11</div>
+            </div>
+
+            <div class="item full">
+                <div class="label">الجهة المرخصة المذكورة في المستند</div>
+                <div class="value">
+                    وزارة التجارة والصناعة وترويج الاستثمار
+                    — تراخيص التجارة الإلكترونية
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="section">
+
+        <div class="section-title">
+            معلومات الاتصال
+            <small>Contact Information</small>
+        </div>
+
+        <div class="data-grid">
+
+            <div class="item">
+                <div class="label">رقم الهاتف</div>
+                <div class="value" dir="ltr">
+                    +966532455676
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="label">البريد الإلكتروني</div>
+                <div class="value">
+                    admin@rvub.github.io
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="label">الموقع الإلكتروني</div>
+                <div class="value">
+                    rvub.github.io
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="label">الرمز البريدي</div>
+                <div class="value">14384</div>
+            </div>
+
+            <div class="item">
+                <div class="label">المدينة</div>
+                <div class="value">الرياض</div>
+            </div>
+
+            <div class="item">
+                <div class="label">الدولة</div>
+                <div class="value">المملكة العربية السعودية</div>
+            </div>
+
+            <div class="item full">
+                <div class="label">العنوان</div>
+                <div class="value">
+                    طريق الملك سلمان، شارع العليا، الرياض،
+                    14384، المملكة العربية السعودية
+                </div>
+            </div>
+
+            <div class="item full">
+                <div class="label">Address</div>
+                <div class="value" dir="ltr">
+                    King Salman Road, Olaya Street, Riyadh,
+                    14384, Saudi Arabia
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    Zeynep Giyim A.Ş. &copy; 2026
+    <br>
+    زينب للأزياء
+    <br>
+    موقع تجاري مستقل | بيانات الترخيص بحسب المستند المرفق
+</footer>
+
+</body>
+</html>
